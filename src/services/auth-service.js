@@ -14,5 +14,5 @@ export async function register(values) {
 }
 export async function logout(session) {
   // TODO 5.2: Usa privateRequest para enviar POST /logout.
-  throw new Error("Conecta el servicio de logout");
+  return privateRequest({ method: "post", url: "/logout" }, session) 
 }
